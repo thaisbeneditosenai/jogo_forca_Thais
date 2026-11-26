@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JOGO DA FORCA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>FORCA - Proteja o daniel!</h1>
+
+    <svg width="200" height="220" viewBox="0 0 200 220">
+        <line id="parte1" class="parte-forca" x1="20" y1="200" x2="60" y2="200" stroke="#facc15" stroke-width="10" stroke-linecap="round" />
+        <line id="parte2" class="parte-forca" x1="35" y1="200" x2="35" y2="25" stroke="#facc15" stroke-width="10" stroke-linecap="round" />
+        <line id="parte3" class="parte-forca" x1="35" y1="25" x2="135" y2="25" stroke="#facc15" stroke-width="10" stroke-linecap="round" />
+        <line id="parte4" class="parte-forca" x1="135" y1="25" x2="135" y2="45" stroke="#facc15" stroke-width="8" stroke-linecap="round" />
+        <circle id="parte5" class="parte-forca" cx="135" cy="60" r="14" stroke="#f97316" stroke-width="5" fill="none" />
+        <line id="parte6" class="parte-forca" x1="135" y1="74" x2="135" y2="120" stroke="#f97316" stroke-width="5" stroke-linecap="round" />
+        <polyline id="parte7" class="parte-forca" points="135,82 120,96 135,108" stroke="#f97316" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+        <path id="parte8" class="parte-forca" d="M 135 82 Q 150 95 148 112" stroke="#f97316" stroke-width="5" fill="none" stroke-linecap="round" />
+        <path id="parte9" class="parte-forca" d="M 135 120 Q 127 132 127 155" stroke="#f97316" stroke-width="5" fill="none" stroke-linecap="round" />
+        <path id="parte10" class="parte-forca" d="M 135 120 Q 143 132 143 155" stroke="#f97316" stroke-width="5" fill="none" stroke-linecap="round" />
+    </svg>
+
+    <div id="palavra-tela">****</div>
+
+    <div id="texto-tentativas">
+        Tentativas restantes: <span id="numero-tentativas">10</span>
+    </div>
+
+    <div class="area-jogada" id="controles">
+        <input type="text" id="campo-letra" maxlength="1" placeholder="?" autocomplete="off">
+        <button id="btn-tentar" onclick="verificarLetra()">Tentar</button>
+    </div>
+
+    <div id="letras-usadas">Letras usadas: nenhuma</div>
+
+    <div id="mensagem"></div>
+
+    <button id="btn-reiniciar" onclick="iniciarJogo()">Jogar Novamente</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
